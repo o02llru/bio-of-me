@@ -1,0 +1,38 @@
+h1 {
+color :rgb(116, 191, 252);
+font-family: arial;
+text-transform: uppercase;
+}
+
+img{
+ height:30vh;
+ width:20vw;
+ object-fit: cover;
+}
+
+a{text-decoration: none;}
+
+p{
+max-width: 40ch;
+}
+
+.title{
+    display:flex;
+justify-content: center;
+}
+
+.img-bloc{
+  width:100%;
+  display:flex;
+  justify-content: center;  
+}
+
+.bloc-p{
+ display:flex;
+justify-content: center;   
+}
+
+.btn{
+background-color: antiquewhite;
+justify-content: center;  
+}
